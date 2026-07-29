@@ -1,0 +1,14 @@
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\bin\Debug\net10.0\ProyekAkhir.exe
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\bin\Debug\net10.0\ProyekAkhir.deps.json
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\bin\Debug\net10.0\ProyekAkhir.runtimeconfig.json
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\bin\Debug\net10.0\ProyekAkhir.dll
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\bin\Debug\net10.0\ProyekAkhir.pdb
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\obj\Debug\net10.0\ProyekAkhir.GeneratedMSBuildEditorConfig.editorconfig
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\obj\Debug\net10.0\ProyekAkhir.AssemblyInfoInputs.cache
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\obj\Debug\net10.0\ProyekAkhir.AssemblyInfo.cs
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\obj\Debug\net10.0\ProyekAkhir.csproj.CoreCompileInputs.cache
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\obj\Debug\net10.0\ProyekAkhir.dll
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\obj\Debug\net10.0\refint\ProyekAkhir.dll
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\obj\Debug\net10.0\ProyekAkhir.pdb
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\obj\Debug\net10.0\ProyekAkhir.genruntimeconfig.cache
+D:\SOFWAN\Kuliah\Semester 2\Tugas\Algoritma dan Pemrograman 2\ProyekAkhir\obj\Debug\net10.0\ref\ProyekAkhir.dll

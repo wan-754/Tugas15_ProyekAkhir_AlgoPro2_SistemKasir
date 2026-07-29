@@ -1,0 +1,12 @@
+===== TRANSAKSI 30-07-2026 01:57:03 =====
+Roti Coklat x3 = Rp24,000 (diskon Rp0)
+Total Bayar : Rp24,000
+Uang Diberikan : Rp25,000
+Kembalian : Rp1,000
+
+===== TRANSAKSI 30-07-2026 02:30:30 =====
+Sikat Gigi x2 = Rp8,000 (diskon Rp0)
+Total Bayar : Rp8,000
+Uang Diberikan : Rp10,000
+Kembalian : Rp2,000
+
